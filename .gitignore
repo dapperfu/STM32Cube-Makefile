@@ -1,1 +1,6 @@
 **/STM32Cube-IDE/*
+toolchains/
+tools/
+manifests/
+build/
+.venv/
